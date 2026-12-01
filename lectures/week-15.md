@@ -11,7 +11,7 @@ nav_order: 15
 * Data sampling
 
 ### Lessons:
-  * [Tuesday: slides]()
+  * [Tuesday: slides](https://xinchenyu.github.io/csc380/Slides/26s380_statistics2_1_long.pdf)
   * [Thursday: slides]()
 
 
