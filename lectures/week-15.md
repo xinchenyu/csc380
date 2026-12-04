@@ -12,7 +12,7 @@ nav_order: 15
 
 ### Lessons:
   * [Tuesday: slides](https://xinchenyu.github.io/csc380/Slides/26s380_statistics2_1_long.pdf)
-  * [Thursday: slides]()
+  * [Thursday: slides](https://xinchenyu.github.io/csc380/Slides/26s380_data2_long.pdf)
 
 
 ### Important Dates:
